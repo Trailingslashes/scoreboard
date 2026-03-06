@@ -1,0 +1,81 @@
+@font-face {
+    font-family: 'CursedTimer';
+    src: url('fonts/CursedTimerUlil-Aznm.ttf'), format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+body {
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    background-color: #1B244A;
+    width: 575px;
+    height: 385px;
+    margin: 50px auto;
+    border-radius: 5px;
+}
+
+h3 {
+    color: #EEEEEE;
+    font-weight: bold;
+    font-size: 30px;
+    margin-bottom: -50px;
+}
+
+.score {
+    width: 155px;
+    height: 120px;
+    background-color: black;
+    border-radius: 5px;
+    
+}
+
+.score p {
+    font-family: CursedTimer;
+    color: #F94F6D;
+    font-size: 80px;
+    padding: 10%;
+}
+
+.plus-btn {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.plus-btn button {
+    cursor: pointer; 
+    border-color: #9AABD8;
+    border-style: solid;
+    height: 45px;
+    width: 45px;
+    color: #9AABD8;
+    border-radius: 5px;
+}
+
+.reset-btn {
+    margin-top: 20px;
+    background-color: #F94F6D; 
+    color: #EEEEEE;
+    font-size: 1.5em;
+    font-family: 'CursedTimer';
+}
+
+button {
+    border-radius: 5px;   
+    cursor: pointer; 
+    width: 155px;
+    height: 45px;
+    background-color: transparent;
+}
+
+button:focus,
+button:active {
+  outline: none;
+  box-shadow: none;
+  cursor: pointer; 
+}
